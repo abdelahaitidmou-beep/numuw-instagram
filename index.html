@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نُمُو — خدمات زيادة متابعين ولايكات ومشاهدات إنستغرام</title>
+  <meta name="description" content="أسعار واضحة لكل 1,000: متابعين إنستغرام بـ 1$، لايكات بـ 0.3$، مشاهدات بـ 0.2$. بدون كلمة مرور وتواصل مباشر عبر واتساب +212 649-145415." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">ن</span>
+        <span>نُمُو</span>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#services">الأسعار</a>
+        <a href="#calculator">حاسبة السعر</a>
+        <a href="#how-it-works">طريقة الطلب</a>
+        <a href="#features">المزايا</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="currency-switch" role="group" aria-label="اختيار العملة">
+          <button type="button" data-currency="USD" class="currency-btn is-active">$</button>
+          <button type="button" data-currency="MAD" class="currency-btn">د.م.</button>
+          <button type="button" data-currency="SAR" class="currency-btn">ر.س.</button>
+        </div>
+
+        <a href="https://wa.me/212649145415" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">واتساب</a>
+
+        <button type="button" id="mobileMenuBtn" class="menu-btn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileNav">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileNav" class="mobile-nav">
+      <div class="mobile-nav-links">
+        <a href="#services" class="mobile-link">الأسعار</a>
+        <a href="#calculator" class="mobile-link">حاسبة السعر</a>
+        <a href="#how-it-works" class="mobile-link">طريقة الطلب</a>
+        <a href="#features" class="mobile-link">المزايا</a>
+        <a href="#faq" class="mobile-link">الأسئلة الشائعة</a>
+      </div>
+      <div class="mobile-currency-row">
+        <span>العملة</span>
+        <div class="currency-switch mobile-inline">
+          <button type="button" data-currency="USD" class="currency-btn is-active">$</button>
+          <button type="button" data-currency="MAD" class="currency-btn">د.م.</button>
+          <button type="button" data-currency="SAR" class="currency-btn">ر.س.</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1 class="hero-title">خدمات زيادة متابعين ولايكات ومشاهدات إنستغرام بأسعار واضحة</h1>
+          <p class="hero-subtitle">
+            أسعار ثابتة وشفافة لكل 1,000 دون تعقيد أو كلمة مرور. اختر الخدمة والكمية المناسبة وتواصل معنا مباشرة عبر واتساب لتأكيد طلبك.
+          </p>
+          <div class="hero-cta-row">
+            <button type="button" data-open-order="followers" class="btn btn-primary">اطلب الآن</button>
+            <a href="https://wa.me/212649145415" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <span>تواصل عبر واتساب</span>
+              <span dir="ltr" class="tabular-nums wa-num-muted">+212 649-145415</span>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="stat-value tabular-nums price-per-1k" data-service="followers">$1</div>
+              <div class="stat-label">لكل 1,000 متابع</div>
+            </div>
+            <div>
+              <div class="stat-value tabular-nums price-per-1k" data-service="likes">$0.30</div>
+              <div class="stat-label">لكل 1,000 لايك</div>
+            </div>
+            <div>
+              <div class="stat-value tabular-nums price-per-1k" data-service="views">$0.20</div>
+              <div class="stat-label">لكل 1,000 مشاهدة</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card preview-card">
+          <div class="preview-header">
+            <div>
+              <div class="profile-name">ملخص الأسعار لكل 1,000</div>
+              <div class="profile-handle">تحديث تلقائي حسب العملة المختارة</div>
+            </div>
+            <span class="tag">بدون كلمة سر</span>
+          </div>
+
+          <div class="price-list-summary">
+            <div class="price-list-row">
+              <div>
+                <div class="profile-name">متابعين إنستغرام</div>
+                <div class="metric-label">لكل 1,000 متابع</div>
+              </div>
+              <div class="summary-price tabular-nums text-primary price-per-1k" data-service="followers">$1</div>
+            </div>
+            <div class="price-list-row">
+              <div>
+                <div class="profile-name">لايكات إنستغرام</div>
+                <div class="metric-label">لكل 1,000 لايك</div>
+              </div>
+              <div class="summary-price tabular-nums text-primary price-per-1k" data-service="likes">$0.30</div>
+            </div>
+            <div class="price-list-row">
+              <div>
+                <div class="profile-name">مشاهدات إنستغرام</div>
+                <div class="metric-label">لكل 1,000 مشاهدة</div>
+              </div>
+              <div class="summary-price tabular-nums text-primary price-per-1k" data-service="views">$0.20</div>
+            </div>
+          </div>
+
+          <div class="summary-cta">
+            <a href="https://wa.me/212649145415" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">اطلب مباشرة عبر واتساب</a>
+            <div class="summary-phone" dir="ltr">+212 649-145415</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-surface">
+      <div class="container">
+        <div class="pricing-head-row">
+          <div class="section-head" style="margin-bottom:0;">
+            <h2 class="section-title">قائمة الخدمات والأسعار</h2>
+            <p class="section-desc">اختر الخدمة التي تناسبك وابدأ بأي كمية ابتداءً من 1,000 وحدة.</p>
+          </div>
+          <div class="currency-switch mobile-inline" role="group" aria-label="تغيير العملة">
+            <button type="button" data-currency="USD" class="currency-btn is-active">USD ($)</button>
+            <button type="button" data-currency="MAD" class="currency-btn">MAD (د.م.)</button>
+            <button type="button" data-currency="SAR" class="currency-btn">SAR (ر.س.)</button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="plan-card">
+            <div>
+              <h3 class="plan-name">مشاهدات إنستغرام</h3>
+              <p class="plan-sub">لمقاطع الريلز والفيديوهات لرفع عدد المشاهدات.</p>
+            </div>
+            <div class="plan-price-block">
+              <div class="plan-price-row">
+                <span class="price-value tabular-nums price-per-1k" data-service="views">$0.20</span>
+                <span class="price-unit">/ لكل 1,000 مشاهدة</span>
+              </div>
+              <div class="billing-note">مثال: 10,000 مشاهدة = <strong class="tabular-nums example-10k" data-service="views">$2</strong></div>
+            </div>
+            <ul class="plan-features">
+              <li><span class="check-icon">✓</span><span>مناسب للريلز والفيديوهات العامة</span></li>
+              <li><span class="check-icon">✓</span><span>يكفي إرسال رابط الفيديو فقط</span></li>
+              <li><span class="check-icon">✓</span><span>بدون كلمة مرور أو صلاحيات دخول</span></li>
+              <li><span class="check-icon">✓</span><span>تأكيد الطلب عبر واتساب</span></li>
+            </ul>
+            <button type="button" data-open-order="views" class="btn btn-secondary btn-block">طلب مشاهدات</button>
+          </article>
+
+          <article class="plan-card is-featured">
+            <div class="plan-top">
+              <div>
+                <h3 class="plan-name">متابعين إنستغرام</h3>
+                <p class="plan-sub">الخدمة الأكثر طلباً لدعم واجهة الحساب وزيادة المتابعين.</p>
+              </div>
+              <span class="plan-badge">الأكثر طلباً</span>
+            </div>
+            <div class="plan-price-block">
+              <div class="plan-price-row">
+                <span class="price-value tabular-nums price-per-1k" data-service="followers">$1</span>
+                <span class="price-unit">/ لكل 1,000 متابع</span>
+              </div>
+              <div class="billing-note">مثال: 10,000 متابع = <strong class="tabular-nums example-10k" data-service="followers">$10</strong></div>
+            </div>
+            <ul class="plan-features">
+              <li><span class="check-icon">✓</span><span>سعر ثابت: كل 1,000 متابع بـ <span class="price-per-1k" data-service="followers">$1</span></span></li>
+              <li><span class="check-icon">✓</span><span>يكفي اسم المستخدم العام (@username)</span></li>
+              <li><span class="check-icon">✓</span><span>لا نطلب كلمة المرور أبداً</span></li>
+              <li><span class="check-icon">✓</span><span>متابعة مباشرة للطلب عبر واتساب</span></li>
+            </ul>
+            <button type="button" data-open-order="followers" class="btn btn-primary btn-block">طلب متابعين</button>
+          </article>
+
+          <article class="plan-card">
+            <div>
+              <h3 class="plan-name">لايكات إنستغرام</h3>
+              <p class="plan-sub">لدعم منشورات الصور والكاروسيل ومقاطع الريلز.</p>
+            </div>
+            <div class="plan-price-block">
+              <div class="plan-price-row">
+                <span class="price-value tabular-nums price-per-1k" data-service="likes">$0.30</span>
+                <span class="price-unit">/ لكل 1,000 لايك</span>
+              </div>
+              <div class="billing-note">مثال: 10,000 لايك = <strong class="tabular-nums example-10k" data-service="likes">$3</strong></div>
+            </div>
+            <ul class="plan-features">
+              <li><span class="check-icon">✓</span><span>مناسب لجميع المنشورات العامة</span></li>
+              <li><span class="check-icon">✓</span><span>إمكانية توزيع الكمية بالاتفاق عبر واتساب</span></li>
+              <li><span class="check-icon">✓</span><span>يكفي رابط المنشور فقط</span></li>
+              <li><span class="check-icon">✓</span><span>دعم سريع عبر واتساب</span></li>
+            </ul>
+            <button type="button" data-open-order="likes" class="btn btn-secondary btn-block">طلب لايكات</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="calculator" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">حاسبة السعر الفورية</h2>
+          <p class="section-desc">اختر الخدمة وحدد الكمية المطلوبة لمعرفة التكلفة فوراً، ثم أرسل الطلب مباشرة إلى واتساب.</p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="card calc-panel-card">
+            <div class="field">
+              <span class="field-label">اختر الخدمة</span>
+              <div class="freq-group">
+                <button type="button" data-calc-service="followers" class="freq-btn calc-service-btn is-active">متابعين</button>
+                <button type="button" data-calc-service="likes" class="freq-btn calc-service-btn">لايكات</button>
+                <button type="button" data-calc-service="views" class="freq-btn calc-service-btn">مشاهدات</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="field-label-row">
+                <label for="qtySlider">الكمية المطلوبة</label>
+                <span id="qtyDisplay" class="tabular-nums text-primary">5,000</span>
+              </div>
+              <input id="qtySlider" class="range-input" type="range" min="1000" max="50000" step="1000" value="5000" />
+              <div class="preset-row">
+                <button type="button" data-preset-qty="1000" class="preset-qty">1,000</button>
+                <button type="button" data-preset-qty="5000" class="preset-qty">5,000</button>
+                <button type="button" data-preset-qty="10000" class="preset-qty">10,000</button>
+                <button type="button" data-preset-qty="25000" class="preset-qty">25,000</button>
+                <button type="button" data-preset-qty="50000" class="preset-qty">50,000</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="calcHandle" class="field-label">اسم الحساب أو رابط المنشور (اختياري)</label>
+              <input id="calcHandle" type="text" dir="ltr" placeholder="@youraccount أو رابط المنشور" class="input" style="text-align:left;" />
+            </div>
+          </div>
+
+          <div class="card calc-panel-card">
+            <div class="calc-summary-head">
+              <div class="metric-label">ملخص الطلب</div>
+              <div id="calcServiceLabel" class="calc-summary-title">متابعين إنستغرام</div>
+            </div>
+
+            <div class="calc-kv-list">
+              <div class="calc-kv">
+                <span>الكمية</span>
+                <strong id="calcQtySummary" class="tabular-nums">5,000</strong>
+              </div>
+              <div class="calc-kv">
+                <span>السعر لكل 1,000</span>
+                <strong id="calcUnitPrice" class="tabular-nums">$1</strong>
+              </div>
+            </div>
+
+            <div class="calc-total-row">
+              <span>الإجمالي</span>
+              <strong id="calcTotalPrice" class="tabular-nums text-primary calc-total-num">$5</strong>
+            </div>
+
+            <div class="calc-actions">
+              <a id="calcWhatsAppLink" href="https://wa.me/212649145415" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">إرسال الطلب عبر واتساب</a>
+              <button type="button" id="calcOpenModalBtn" class="btn btn-secondary btn-block">تعبئة نموذج الطلب</button>
+            </div>
+            <div class="summary-phone" style="margin-top:12px;">
+              واتساب مباشر: <span dir="ltr">+212 649-145415</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section section-surface">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">طريقة الطلب في ثلاث خطوات</h2>
+          <p class="section-desc">خطوات بسيطة وسريعة بدون تسجيل حساب أو إدخال بيانات سرية.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="plan-card">
+            <div class="step-num tabular-nums">01</div>
+            <h3 class="step-title">اختر الخدمة والكمية</h3>
+            <p class="step-desc">حدد ما تحتاجه (متابعين، لايكات، أو مشاهدات) واختر الكمية باستخدام الحاسبة لمعرفة السعر الدقيق.</p>
+          </article>
+          <article class="plan-card">
+            <div class="step-num tabular-nums">02</div>
+            <h3 class="step-title">أرسل اسم الحساب أو الرابط</h3>
+            <p class="step-desc">تأكد أن الحساب أو المنشور عام (Public) وأرسل الرابط فقط — لا نطلب كلمة المرور إطلاقاً.</p>
+          </article>
+          <article class="plan-card">
+            <div class="step-num tabular-nums">03</div>
+            <h3 class="step-title">تأكيد الطلب عبر واتساب</h3>
+            <p class="step-desc">تواصل معنا على الرقم <span dir="ltr">+212 649-145415</span> للاتفاق على طريقة الدفع ومتابعة تنفيذ طلبك.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">مزايا التعامل معنا</h2>
+          <p class="section-desc">وضوح تام في الأسعار وسهولة في التواصل المباشر.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h3 class="feature-title">بدون كلمة مرور</h3>
+              <p class="feature-desc">نحتاج فقط إلى اسم المستخدم العام أو رابط المنشور، دون أي بيانات دخول أو صلاحيات.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div>
+              <h3 class="feature-title">أسعار ثابتة وشفافة</h3>
+              <p class="feature-desc">1$ لكل 1,000 متابع، 0.30$ لكل 1,000 لايك، و0.20$ لكل 1,000 مشاهدة بدون رسوم مخفية.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </div>
+            <div>
+              <h3 class="feature-title">تواصل مباشر عبر واتساب</h3>
+              <p class="feature-desc">رد مباشر ومتابعة لطلبك عبر واتساب على الرقم <span dir="ltr">+212 649-145415</span>.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
+            <div>
+              <h3 class="feature-title">كميات مرنة تناسب ميزانيتك</h3>
+              <p class="feature-desc">يمكنك طلب 1,000 وحدة أو أكثر، أو تنسيق باقة مخصصة تجمع بين المتابعين واللايكات والمشاهدات.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-surface">
+      <div class="container faq-wrap">
+        <h2 class="section-title" style="margin-bottom:28px;">الأسئلة الشائعة</h2>
+        <div class="accordion">
+          <div class="accordion-item" data-open="true">
+            <button type="button" class="accordion-trigger">
+              <span>هل تطلبون كلمة مرور حسابي على إنستغرام؟</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <p>لا، إطلاقاً. نحتاج فقط إلى اسم المستخدم العام للحساب أو رابط المنشور/الريلز، مع التأكد من أن الحساب عام (Public) وليس خاصاً.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-open="false">
+            <button type="button" class="accordion-trigger">
+              <span>كم سعر المتابعين واللايكات والمشاهدات؟</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <p>كل 1,000 متابع بسعر 1$، وكل 1,000 لايك بسعر 0.30$، وكل 1,000 مشاهدة بسعر 0.20$. يمكنك تحويل العملة إلى الدرهم المغربي أو الريال السعودي من أعلى الصفحة.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-open="false">
+            <button type="button" class="accordion-trigger">
+              <span>كيف أؤكد الطلب وأدفع؟</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <p>بعد اختيار الخدمة والكمية، اضغط على زر «إرسال الطلب عبر واتساب» للتواصل مباشرة على الرقم <span dir="ltr">+212 649-145415</span> وتأكيد وسيلة الدفع المناسبة لك.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card cta-box">
+          <div>
+            <h2>جاهز لطلب الخدمة؟</h2>
+            <p>تواصل معنا مباشرة عبر واتساب على الرقم <strong dir="ltr">+212 649-145415</strong> لتأكيد طلبك أو الاستفسار عن كميات مخصصة.</p>
+          </div>
+          <a href="https://wa.me/212649145415" target="_blank" rel="noopener noreferrer" class="btn btn-primary">تواصل عبر واتساب الآن</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand" style="font-size:1rem; margin-bottom:6px;">
+          <span class="brand-mark" style="width:26px; height:26px; font-size:0.8rem;" aria-hidden="true">ن</span>
+          <span>نُمُو</span>
+        </div>
+        <div>خدمات إنستغرام بأسعار واضحة لكل 1,000 — غير تابعة لشركة Meta.</div>
+      </div>
+      <div class="footer-links">
+        <a href="#services">الأسعار</a>
+        <a href="#calculator">حاسبة السعر</a>
+        <a href="https://wa.me/212649145415" target="_blank" rel="noopener noreferrer" dir="ltr">+212 649-145415</a>
+        <span>© 2026 نُمُو</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="orderModal" class="modal-backdrop" data-open="false" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle">تجهيز الطلب</h3>
+          <p>لا نطلب كلمة المرور — فقط اسم المستخدم أو رابط المنشور.</p>
+        </div>
+        <button type="button" id="closeModalBtn" class="close-btn" aria-label="إغلاق">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <form id="orderForm" novalidate>
+        <div class="form-grid-2">
+          <div>
+            <label for="orderService" class="field-label">الخدمة</label>
+            <select id="orderService" class="select">
+              <option value="followers">متابعين إنستغرام ($1 / 1,000)</option>
+              <option value="likes">لايكات إنستغرام ($0.30 / 1,000)</option>
+              <option value="views">مشاهدات إنستغرام ($0.20 / 1,000)</option>
+            </select>
+          </div>
+          <div>
+            <label for="orderQty" class="field-label">الكمية (مضاعفات 1,000)</label>
+            <input id="orderQty" type="number" min="1000" max="500000" step="1000" value="5000" class="input tabular-nums" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="igTarget" class="field-label">اسم حساب إنستغرام أو رابط المنشور *</label>
+          <input id="igTarget" type="text" dir="ltr" placeholder="@youraccount أو https://instagram.com/..." class="input" style="text-align:left;" required />
+        </div>
+
+        <div class="form-group">
+          <label for="orderNote" class="field-label">ملاحظة إضافية (اختياري)</label>
+          <input id="orderNote" type="text" placeholder="مثال: توزيع اللايكات على آخر 5 منشورات" class="input" />
+        </div>
+
+        <div class="total-box">
+          <span>الإجمالي</span>
+          <strong id="orderTotal" class="tabular-nums">$5</strong>
+        </div>
+
+        <div id="formError" class="form-error is-hidden"></div>
+        <button type="submit" class="btn btn-primary btn-block">متابعة وإرسال عبر واتساب</button>
+      </form>
+
+      <div id="orderSuccess" class="success-box is-hidden">
+        <div class="success-icon">✓</div>
+        <h4 style="margin:0 0 6px; font-size:1.15rem;">طلبك جاهز للإرسال</h4>
+        <div style="font-size:0.84rem; color:var(--ink-muted);">
+          رقم المرجع: <strong id="orderRef" dir="ltr">NM-1042</strong>
+        </div>
+        <div id="orderSummaryText" class="order-summary-list"></div>
+        <a id="modalWhatsAppBtn" href="https://wa.me/212649145415" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" style="margin-bottom:10px;">
+          فتح واتساب لإرسال الطلب (<span dir="ltr">+212 649-145415</span>)
+        </a>
+        <button type="button" id="doneModalBtn" class="btn btn-secondary btn-block">العودة للموقع</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
